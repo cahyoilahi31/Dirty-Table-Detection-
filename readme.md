@@ -140,7 +140,7 @@ results = model.predict(source='path/to/test_video.mp4', show=True, conf=0.5)
 Dokumentasi lengkap mengenai pengujian lapangan dan pengujian video real-time telah diunggah ke Google Drive.
 
 * 📽️ **Video Pengujian:** [Buka Dokumentasi Pengujian di Google Drive](https://drive.google.com/drive/folders/1h6oJoPzmLqRuIQDoUb5S0Q9aFmeWfWnu?usp=drive_link)
-* 📈 **Metrik Evaluasi:** [Buka Dokumentasi Pengujian di Google Drive]([https://drive.google.com/drive/folders/1h6oJoPzmLqRuIQDoUb5S0Q9aFmeWfWnu?usp=drive_link](https://drive.google.com/drive/folders/1urF4oyCxXyDEEX1cxIrSVGR_vGEEMedQ?usp=drive_link))
+* 📈 **Metrik Evaluasi:** [Buka Dokumentasi Pengujian di Google Drive](https://drive.google.com/drive/folders/1urF4oyCxXyDEEX1cxIrSVGR_vGEEMedQ?usp=drive_link)
 
 ---
 
